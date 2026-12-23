@@ -53,16 +53,18 @@ is set, so you can follow the logic offline. Free API tiers are rate-limited —
 
 ## Free guides
 
-- [How to learn AI in 2026 — a beginner's roadmap](https://aiseason.tech/learn-ai)
+- [How to learn AI: a beginner's roadmap](https://aiseason.tech/learn-ai)
 - [What are AI agents?](https://aiseason.tech/what-are-ai-agents)
 - [How to build an AI agent in Python, step by step](https://aiseason.tech/how-to-build-an-ai-agent)
 - [AI agent frameworks compared](https://aiseason.tech/ai-agent-frameworks)
 - [AI agents glossary](https://aiseason.tech/ai-agents-glossary)
+- [Agentic AI roadmap for beginners](https://aiseason.tech/ai-agents-learning-roadmap)
+- [n8n course in Roman Urdu (7 free lessons)](https://aiseason.tech/n8n-course-in-urdu)
 
 ## About AI Season
 
 AI Season is a live online AI agents bootcamp founded in Karachi by Abdul Rahman Azam. The
-6-week, 12-session course takes students with basic Python to building, evaluating and deploying AI
+6-week, 12-session course takes complete beginners (no Python needed to start) to building, evaluating and deploying AI
 agents with LangChain, LangGraph, RAG, tool calling, MCP, guardrails and production deployment —
 explained in Urdu, coded in English.
 
